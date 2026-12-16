@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this calculator, please cite it as below."
+title: "CR-DGE calculator after pancreatoduodenectomy"
+version: 1.0.0
+type: software
+authors:
+  - family-names: "Ceuppens"
+    given-names: "Sebastiaan"
+    affiliation: "University of Pittsburgh Medical Center"
+    orcid: "https://orcid.org/0009-0001-8628-1987"
+abstract: "Web calculator for the predicted probability of clinically relevant delayed gastric emptying (ISGPS grade B/C) after pancreatoduodenectomy, from six factors known by the end of the operation."
+license: MIT
+keywords:
+  - pancreatoduodenectomy
+  - delayed gastric emptying
+  - clinical prediction model
